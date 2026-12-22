@@ -1,0 +1,86 @@
+[
+  {
+    "id": "C01",
+    "chat_alias": "A1",
+    "ttn": "00000000000001",
+    "http": 200,
+    "request_expected": true
+  },
+  {
+    "id": "C02",
+    "chat_alias": "A1",
+    "ttn": "00000000000002",
+    "http": 200,
+    "request_expected": true
+  },
+  {
+    "id": "C03",
+    "chat_alias": "A1",
+    "ttn": "00000000000003",
+    "http": 429,
+    "request_expected": true
+  },
+  {
+    "id": "C04",
+    "chat_alias": "A1",
+    "ttn": "00000000000004",
+    "http": 503,
+    "request_expected": true
+  },
+  {
+    "id": "C05",
+    "chat_alias": "A1",
+    "ttn": "00000000000005",
+    "http": 404,
+    "request_expected": true
+  },
+  {
+    "id": "C06",
+    "chat_alias": "A2",
+    "ttn": "00000000000001",
+    "http": 403,
+    "request_expected": false
+  },
+  {
+    "id": "C07",
+    "chat_alias": "A1",
+    "ttn": "00000000000006",
+    "http": 403,
+    "request_expected": false
+  },
+  {
+    "id": "C08",
+    "chat_alias": "A1",
+    "ttn": "abc",
+    "http": 400,
+    "request_expected": false
+  },
+  {
+    "id": "C09",
+    "chat_alias": "A1",
+    "ttn": "0000000000000",
+    "http": 400,
+    "request_expected": false
+  },
+  {
+    "id": "C10",
+    "chat_alias": "A1",
+    "ttn": "000000000000000",
+    "http": 400,
+    "request_expected": false
+  },
+  {
+    "id": "C11",
+    "chat_alias": "A1",
+    "ttn": "١٤000000000000",
+    "http": 400,
+    "request_expected": false
+  },
+  {
+    "id": "C12",
+    "chat_alias": "A1",
+    "ttn": " 00000000000001 ",
+    "http": 200,
+    "request_expected": true
+  }
+]
